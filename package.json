@@ -48,10 +48,10 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/makinenvilma/neighbour-help.git"
+    "url": "git+https://github.com/makinenvilma/koto.git"
   },
   "bugs": {
-    "url": "https://github.com/makinenvilma/neighbour-help/issues"
+    "url": "https://github.com/makinenvilma/koto/issues"
   },
-  "homepage": "https://github.com/makinenvilma/neighbour-help#readme"
+  "homepage": "https://github.com/makinenvilma/koto#readme"
 }

@@ -111,8 +111,8 @@ createdb koto
 Then:
 
 ```bash
-git clone https://github.com/makinenvilma/neighbour-help.git
-cd neighbour-help
+git clone https://github.com/makinenvilma/koto.git
+cd koto
 npm install
 cp .env.example .env       # then check DATABASE_URL matches your setup
 npx prisma migrate dev     # creates the tables
